@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Rmoney: fixed monthly brokerage plans | Algo trading brokerage</title>
+<meta name="description" content="Rmoney fixed monthly brokerage plans for algo traders. Free XTS API, free account opening, works on Tradetron.">
+</head><body class="theme-rm">
+<div class="wrap">
+<nav aria-label="Main"><a class="logo" href="index.html">Algo<b>Broking</b></a><ul><li><a href="index.html">All brokers</a></li><li><a href="acagarwal.html">AC Agarwal</a></li><li><a class="btn sm tg" href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Message us on Telegram</a></li><li class="keep"><button class="mode" id="mode" type="button">☾ Dark</button></li></ul></nav>
+<header class="phero">
+<div>
+<span class="brand"><img src="logos/rmoney.png" alt="Rmoney" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span class="fb">Rmoney</span></span>
+<div class="price">Fixed monthly<br>brokerage plans<small>Choose any one plan</small></div>
+<p class="lead" style="margin-top:0">Pay a fixed amount each month and trade without watching the brokerage meter. Free and fast XTS API, and it works on Tradetron.</p>
+<p style="margin-top:1.5rem"><a class="btn" href="https://tinyurl.com/3x5nprne" target="_blank" rel="noopener">Open Rmoney account</a></p>
+<div class="jump"><a href="#why">Why traders prefer it</a><a href="#plans">Plans</a><a href="#start">How to get started</a><a href="#tradetron">Connect to Tradetron</a></div>
+</div>
+<div class="calc sheet">
+<h2>How much will you save?</h2>
+<p class="sub">Compared with a broker that charges ₹20 per order.</p>
+<label for="orders">Orders per month <output id="out">2,000</output></label>
+<input type="range" id="orders" min="100" max="20000" step="100" value="2000">
+<div class="lab" id="sl">Segments you trade</div>
+<div class="seg" role="group" aria-labelledby="sl">
+<button type="button" data-k="nfo" aria-pressed="true">NFO / BFO</button><button type="button" data-k="mcx" aria-pressed="false">MCX</button><button type="button" data-k="cur" aria-pressed="false">Currency</button>
+</div>
+<div class="rows" id="rows" aria-live="polite"></div>
+<div class="save" id="save"></div>
+<p class="fine">Estimate of monthly brokerage only, before GST, exchange charges, STT and other statutory levies. For the ₹999 plan, the 1,000 free orders are counted across all your selected segments combined.</p>
+</div>
+</header>
+
+<section class="panel sheet" id="why">
+<h2>Why traders prefer Rmoney</h2>
+<ul class="why" style="padding:0;margin-top:1.25rem">
+<li>Fixed monthly plans for tension-free trading</li>
+<li>Free and fast XTS API</li>
+<li>Free account opening and no Demat AMC</li>
+<li>Tradetron generates the token automatically</li>
+</ul>
+</section>
+
+<section class="panel sheet" id="plans">
+<h2>Choose any one plan</h2>
+<p class="intro">Monthly plans are charged per segment, plus GST. A per-order option is also available. Free algo trading support comes with every plan.</p>
+<div class="plans">
+<div class="plan"><h3>Per order</h3><div class="amt">₹9<span>+ GST per order</span></div><p>Flat <b>₹9 per order</b> for all orders in any segment.</p></div>
+<div class="plan"><h3>Monthly plan</h3><div class="amt">₹999<span>+ GST per month per segment<br>₹499 for Currency</span></div><p>First <b>1,000 XTS orders at ₹0</b> brokerage. Beyond that, just <b>₹1 per order</b>.</p></div>
+<div class="plan top"><h3>Unlimited plan</h3><div class="amt">₹2,499<span>+ GST per month per segment</span></div><p><b>Unlimited XTS orders</b> at ₹0 brokerage, in each segment you take it for.</p></div>
+</div>
+</section>
+
+<section class="panel sheet" id="start">
+<h2>How to get started</h2>
+<p class="intro">Four steps from application to a working API.</p>
+<ol class="steps">
+<li><h3>Complete the application</h3><p>Open your Rmoney account using the link below.</p><a class="btn" href="https://tinyurl.com/3x5nprne" target="_blank" rel="noopener">Open Rmoney account</a></li>
+<li><h3>Wait for your Client ID</h3><p>Your Client ID is sent to your registered email within 1 to 2 working days, as long as nothing is pending on your application.</p></li>
+<li><h3>XTS and API activation</h3>
+<p>Once you receive your Client ID, sign up on the XTS API dashboard. Log in to the same dashboard and create an <b>Interactive (Non-Algo) API</b>.</p>
+<p><a href="https://xts.rmoneyindia.co.in:3000/dashboard#!/login" target="_blank" rel="noopener">XTS dashboard</a> &nbsp;|&nbsp; <a href="https://www.youtube.com/watch?v=mM4imBh6wYk" target="_blank" rel="noopener">Video tutorial</a></p>
+<div class="note">Wait for the API to become active. The website may show a charge for it, but the API is free of charge for you. If it is not active after 1 day, or you face any issue in an XTS step, email Rmoney at <a href="mailto:askus@rmoneyindia.com?cc=apexalgosindia@gmail.com&subject=XTS%20API%20issue%20-%20Client%20ID">askus@rmoneyindia.com</a> and cc <a href="mailto:apexalgosindia@gmail.com">apexalgosindia@gmail.com</a>.</div></li>
+<li><h3>You're all set</h3><p>Your account is open, XTS is active, the API is created and your keys are ready. You can now trade through the API.</p></li>
+</ol>
+<div class="note"><b>Stuck at any step?</b> Contact us on <a href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Telegram</a> or <a href="mailto:apexalgosindia@gmail.com">mail</a>. We will track your application and chase it up on your behalf.</div>
+</section>
+
+<section class="panel sheet" id="tradetron">
+<h2>Connecting the API to Tradetron</h2>
+<p class="intro">Once your XTS API keys are ready, connecting them takes a few minutes. There is no separate API verification step for Rmoney.</p>
+<ol class="steps">
+<li><h3>Open Broker &amp; Exchanges</h3><p>In Tradetron, go to the Broker and Exchanges page and click Add Broker.</p></li>
+<li><h3>Select the right broker</h3><p>Choose <b>Rmoney (symphony)</b> from the list.</p></li>
+<li><h3>Enter your Interactive (Non-Algo) API details</h3><p>Copy them from the API dashboard and paste them here.</p></li>
+<li><h3>Buy a virtual server</h3><p>Click the pencil icon to edit the new broker, choose Enable Virtual Server, select a plan and buy it. Tradetron emails you the IP address.</p></li>
+<li><h3>Update the IP in XTS</h3><p>In the XTS API dashboard, open the Interactive (Non-Algo) API and click Update IP. Paste the IP into Primary IP, save, then click Save IP again to confirm.</p></li>
+<li><h3>Regenerate the token</h3><p>Click the small refresh icon next to the pencil icon to generate the token.</p></li>
+<li><h3>Confirm it worked</h3><p>Token generation should complete successfully. If it doesn't, <a href="#contact">contact support</a> and we will sort it out.</p></li>
+</ol>
+<div class="note"><b>MCX evening session margin.</b> If you want to use the same NSE cash margin in the MCX evening session, you need to email Rmoney at <a href="mailto:askus@rmoneyindia.com?cc=apexalgosindia@gmail.com&subject=Use%20NSE%20cash%20margin%20in%20MCX%20evening%20session">askus@rmoneyindia.com</a> with <a href="mailto:apexalgosindia@gmail.com">apexalgosindia@gmail.com</a> in cc, mentioning your Client ID.</div>
+
+</section>
+<section class="help sheet" id="contact">
+<div><h2>Need help? Talk to us</h2><p>Questions about plans, account opening or Tradetron setup? We reply on Telegram and email.</p></div>
+<div class="ways"><a class="btn tg" href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Message us on Telegram</a><a class="mail" href="mailto:apexalgosindia@gmail.com">apexalgosindia@gmail.com</a></div>
+</section>
+</div>
+<footer><div class="wrap disc">
+<p><b>Disclosure.</b> I am a referral partner of Rmoney. Accounts opened through the links on this page are mapped under me, and I may receive a referral fee or commission from Rmoney at no additional cost to you. The costs shown here are provided to us by the broker. All brokerage and charges are ultimately decided by Rmoney. Other charges such as DP and exchange charges are as per Rmoney's regular tariff: <a href="https://rmoneyindia.com/support/account-charges" target="_blank" rel="noopener">Rmoney account charges</a>. Nothing on this website is investment advice.</p>
+</div></footer>
+<script>
+var o=document.getElementById('orders'),rows=document.getElementById('rows'),seg={nfo:true,mcx:false,cur:false},
+f=function(n){return '₹'+Math.round(n).toLocaleString('en-IN')};
+function r(){var n=+o.value,b=n*20,c=0,m=0,x;document.getElementById('out').textContent=n.toLocaleString('en-IN');
+if(seg.nfo){c++;m+=999}if(seg.mcx){c++;m+=999}if(seg.cur){c++;m+=499}
+var p=[['Per order plan','₹9 per order',n*9],['Monthly ₹999 plan','₹1 per order after 1,000 free orders',m+Math.max(0,n-1000)],['Unlimited plan','₹2,499 per segment, unlimited orders',2499*c]];
+var best=0;p.forEach(function(q,i){if(q[2]<p[best][2])best=i});
+rows.innerHTML='<div class="row"><div>Popular broker<small>₹20 per order</small></div><strong>'+f(b)+'</strong></div>'+
+p.map(function(q,i){var d=b-q[2];return '<div class="row'+(i===best?' best':'')+'"><div>'+q[0]+(i===best?'<span class="badge">Best</span>':'')+'<small>'+q[1]+'</small></div><strong>'+f(q[2])+'<small>'+(d>0?'<br>save '+f(d):'')+'</small></strong></div>';}).join('');
+var s=b-p[best][2];
+document.getElementById('save').innerHTML=s>0?'Best plan: '+p[best][0]+'<br>You save every month<b>'+f(s)+'</b><small>'+f(s*12)+' over a year</small>':'At this volume a ₹20 per-order broker costs less. Try more orders or fewer segments.';}
+o.addEventListener('input',r);
+document.querySelectorAll('.seg button').forEach(function(x){x.addEventListener('click',function(){var k=x.dataset.k,on=Object.keys(seg).filter(function(z){return seg[z]}).length;
+if(seg[k]&&on===1)return;seg[k]=!seg[k];x.setAttribute('aria-pressed',seg[k]);r();});});
+r();
+</script>
+</body></html>

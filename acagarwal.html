@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>AC Agarwal: flat ₹4 per order | Algo trading brokerage</title>
+<meta name="description" content="Flat ₹4 per order with a free, fast XTS API for Tradetron. No static IP needed for NFO/BFO.">
+</head><body class="theme-ac">
+<div class="wrap">
+<nav aria-label="Main"><a class="logo" href="index.html">Algo<b>Broking</b></a><ul><li><a href="index.html">All brokers</a></li><li><a href="rmoney.html">Rmoney</a></li><li><a class="btn sm tg" href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Message us on Telegram</a></li><li class="keep"><button class="mode" id="mode" type="button">☾ Dark</button></li></ul></nav>
+<header class="phero">
+<div>
+<span class="brand"><img src="logos/acagarwal.png" alt="AC Agarwal" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span class="fb">AC Agarwal</span></span>
+<div class="price">₹4<small>flat per order, every order</small></div>
+<p class="lead" style="margin-top:0">A flat rate built for algo traders, with a free and fast XTS API that connects straight to Tradetron.</p>
+<p style="margin-top:1.5rem"><a class="btn" href="https://shorturl.at/FVGYt" target="_blank" rel="noopener">Open AC Agarwal account</a></p>
+<div class="jump"><a href="#why">Why traders prefer it</a><a href="#start">How to get started</a><a href="#verify">Verify API</a><a href="#tradetron">Connect to Tradetron</a></div>
+</div>
+<div class="calc sheet">
+<h2>How much will you save?</h2>
+<p class="sub">Compared with a broker that charges ₹20 per order.</p>
+<label for="orders">Orders per month <output id="out">2,000</output></label>
+<input type="range" id="orders" min="100" max="20000" step="100" value="2000">
+<div class="rows" id="rows" aria-live="polite"></div>
+<div class="save" id="save"></div>
+<p class="fine">Brokerage only, before GST, exchange charges, STT and other statutory levies, which are the same at every broker.</p>
+</div>
+</header>
+
+<section class="panel sheet" id="why">
+<h2>Why traders prefer AC Agarwal</h2>
+<ul class="why" style="padding:0;margin-top:1.25rem">
+<li>Built with algo trading in mind</li>
+<li>Free and fast XTS API</li>
+<li>No static IP required for NFO / BFO on Tradetron</li>
+<li>Tradetron generates the token automatically</li>
+</ul>
+</section>
+
+<section class="panel sheet" id="start">
+<h2>How to get started</h2>
+<p class="intro">Four steps from application to a working API.</p>
+<ol class="steps">
+<li><h3>Complete the application</h3><p>Open your AC Agarwal account using the link below and finish the account-opening process.</p><a class="btn" href="https://shorturl.at/FVGYt" target="_blank" rel="noopener">Open AC Agarwal account</a></li>
+<li><h3>Wait for your Client ID</h3><p>Your Client ID is sent to your registered email within 1 to 2 working days, as long as nothing is pending on your application.</p></li>
+<li><h3>XTS and API activation</h3>
+<p>Once you receive your Client ID, <b>do not log in or do anything on the account yet.</b> Your account first has to be shifted to XTS.</p>
+<p>After the shift, you will get an API verification link on your registered email. Verify it to authorise API creation. The API is only created after this email verification is done.</p>
+<p>Your Market Data and Interactive API details are then generated and emailed to you. Reset your password, log in to the API dashboard and open your API keys.</p></li>
+<li><h3>You're all set</h3><p>Your account is open, XTS is active, the API is created and your keys are ready. You can now trade through the API.</p></li>
+</ol>
+<div class="note"><b>Stuck at any step?</b> Contact us on <a href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Telegram</a> or <a href="mailto:apexalgosindia@gmail.com">mail</a>. We will track your application and chase it up on your behalf.</div>
+</section>
+
+<section class="panel sheet" id="verify">
+<h2>Verify API</h2>
+<p class="intro">Once your account shows active, log in to the XTS API dashboard and check that your APIs are ready, before you touch Tradetron.</p>
+<div class="apis">
+<div class="api"><b>Market Data</b><span>Not needed for us</span></div>
+<div class="api use"><b>Interactive Order (Algo)</b><span>Use this on Tradetron</span></div>
+<div class="api"><b>Interactive Order (Non-Algo)</b><span>Use this for MCX</span></div>
+</div>
+<div class="note"><b>API missing, no Algo ID in the Interactive (Algo) API, or API not active?</b> These have to be fixed by AC Agarwal. Email <a href="mailto:care@acagarwal.com?cc=apexalgosindia@gmail.com&subject=API%20issue%20-%20Client%20ID">care@acagarwal.com</a> and cc <a href="mailto:apexalgosindia@gmail.com">apexalgosindia@gmail.com</a>, with your Client ID in the mail.</div>
+<p style="margin-top:1.25rem"><a class="btn" href="https://symphony.acagarwal.com:3000/dashboard#!/login" target="_blank" rel="noopener">Open XTS API dashboard</a></p>
+</section>
+
+<section class="panel sheet" id="tradetron">
+<h2>Connecting the API to Tradetron</h2>
+<p class="intro">Once your XTS API keys have arrived, connecting them takes a few minutes. This covers NFO / BFO and other segments, with no static IP needed.</p>
+<ol class="steps">
+<li><h3>Open Broker &amp; Exchanges</h3><p>In Tradetron, go to the Broker and Exchanges page and click Add Broker.</p></li>
+<li><h3>Select the right broker</h3><p>Choose <b>AC Agarwal Retail XTS</b> from the list.</p></li>
+<li><h3>Enter your Interactive (Algo) API details</h3><p>Use the details from the email you received, or copy them from the API dashboard.</p></li>
+<li><h3>Add app key and secret</h3><p>Enter your app key and secret. Leave the token field blank, then save the broker.</p></li>
+<li><h3>Regenerate the token</h3><p>Click the small refresh icon next to the pencil icon to generate the token.</p></li>
+<li><h3>Confirm it worked</h3><p>Token generation should complete successfully. If it doesn't, <a href="#contact">contact support</a> and we will sort it out.</p></li>
+</ol>
+
+<h2 class="sub-h">Adding the MCX broker</h2>
+<p class="intro">MCX runs through a second broker connection on Tradetron. It uses your Interactive Order (Non-Algo) API and needs a static IP.</p>
+<ol class="steps">
+<li><h3>Add the MCX broker</h3><p>Go to Broker &amp; Exchanges again, click Add Broker and select <b>AC Agarwal Retail MCX</b>.</p></li>
+<li><h3>Enter your Non-Algo API details</h3><p>Use the app key and secret from the Interactive Order (Non-Algo) API in your XTS dashboard. Leave the token field blank and save.</p></li>
+<li><h3>Buy a virtual server</h3><p>Click the pencil icon to edit the new broker, choose Enable Virtual Server, select a plan and buy it. Tradetron emails you the IP address.</p></li>
+<li><h3>Update the IP in XTS</h3><p>In the XTS API dashboard, open the Interactive Order (Non-Algo) API and click Update IP. Paste the IP into Primary IP, save, then click Save IP again to confirm.</p></li>
+<li><h3>Regenerate the token</h3><p>Back in Tradetron, regenerate the token for this broker, the same way as before.</p></li>
+<li><h3>Deploy your MCX strategies here</h3><p>Deploy MCX strategies under <b>AC Agarwal Retail MCX</b>, not under the main AC Agarwal broker.</p></li>
+</ol>
+<div class="note"><b>MCX evening session margin.</b> If you want to use the same NSE cash margin in the MCX evening session, you need to email AC Agarwal at <a href="mailto:care@acagarwal.com?cc=apexalgosindia@gmail.com&subject=Use%20NSE%20cash%20margin%20in%20MCX%20evening%20session">care@acagarwal.com</a> with <a href="mailto:apexalgosindia@gmail.com">apexalgosindia@gmail.com</a> in cc, mentioning your Client ID.</div>
+
+</section>
+<section class="help sheet" id="contact">
+<div><h2>Need help? Talk to us</h2><p>Questions about plans, account opening or Tradetron setup? We reply on Telegram and email.</p></div>
+<div class="ways"><a class="btn tg" href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Message us on Telegram</a><a class="mail" href="mailto:apexalgosindia@gmail.com">apexalgosindia@gmail.com</a></div>
+</section>
+</div>
+<footer><div class="wrap disc">
+<p><b>Disclosure.</b> I am a referral partner of AC Agarwal. Accounts opened through the links on this page are mapped under me, and I may receive a referral fee or commission from AC Agarwal at no additional cost to you. The costs shown here are provided to us by the broker. All brokerage and charges are ultimately decided by AC Agarwal. Other charges such as DP and exchange charges are as per AC Agarwal's regular tariff: <a href="https://www.acagarwal.com/list-of-charges" target="_blank" rel="noopener">AC Agarwal list of charges</a>. Nothing on this website is investment advice.</p>
+</div></footer>
+<script>
+var o=document.getElementById('orders'),f=function(n){return '₹'+Math.round(n).toLocaleString('en-IN')};
+function r(){var n=+o.value,b=n*20,a=n*4;document.getElementById('out').textContent=n.toLocaleString('en-IN');
+document.getElementById('rows').innerHTML='<div class="row"><div>Popular broker<small>₹20 per order</small></div><strong>'+f(b)+'</strong></div>'+
+'<div class="row best"><div>AC Agarwal<span class="badge">Best</span><small>₹4 per order</small></div><strong>'+f(a)+'</strong></div>';
+document.getElementById('save').innerHTML='You save every month<b>'+f(b-a)+'</b><small>'+f((b-a)*12)+' over a year</small>';}
+o.addEventListener('input',r);r();
+</script>
+</body></html>

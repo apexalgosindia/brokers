@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <title>AC Agarwal: flat ₹4 per order | Algo trading brokerage</title>
-<meta name="description" content="Flat ₹4 per order with a free, fast XTS API for Tradetron. No static IP needed for NFO/BFO.">
+<meta name="description" content="Flat ₹4 per order with a free, fast XTS API for Tradetron. Connects easily to Tradetron.">
 </head><body class="theme-ac">
 <div class="wrap">
 <nav aria-label="Main"><a class="logo" href="index.html">Algo<b>Broking</b></a><ul><li><a href="index.html">All brokers</a></li><li><a href="rmoney.html">Rmoney</a></li><li><a class="btn sm tg" href="https://t.me/apexalgosupport" target="_blank" rel="noopener">Message us on Telegram</a></li><li class="keep"><button class="mode" id="mode" type="button">☾ Dark</button></li></ul></nav>
@@ -36,7 +36,7 @@
 <ul class="why" style="padding:0;margin-top:1.25rem">
 <li>Built with algo trading in mind</li>
 <li>Free and fast XTS API</li>
-<li>No static IP required for NFO / BFO on Tradetron</li>
+<li>Supported by Tradetron</li>
 <li>Tradetron generates the token automatically</li>
 </ul>
 </section>
@@ -70,7 +70,7 @@
 
 <section class="panel sheet" id="tradetron">
 <h2>Connecting the API to Tradetron</h2>
-<p class="intro">Once your XTS API keys have arrived, connecting them takes a few minutes. This covers NFO / BFO and other segments, with no static IP needed.</p>
+<p class="intro">Once your XTS API keys have arrived, connecting them takes a few minutes. This covers NFO / BFO and other segments.</p>
 <ol class="steps">
 <li><h3>Open Broker &amp; Exchanges</h3><p>In Tradetron, go to the Broker and Exchanges page and click Add Broker.</p></li>
 <li><h3>Select the right broker</h3><p>Choose <b>AC Agarwal Retail XTS</b> from the list.</p></li>
@@ -81,12 +81,10 @@
 </ol>
 
 <h2 class="sub-h">Adding the MCX broker</h2>
-<p class="intro">MCX runs through a second broker connection on Tradetron. It uses your Interactive Order (Non-Algo) API and needs a static IP.</p>
+<p class="intro">MCX runs through a second broker connection on Tradetron. It uses your Interactive Order (Non-Algo) API.</p>
 <ol class="steps">
 <li><h3>Add the MCX broker</h3><p>Go to Broker &amp; Exchanges again, click Add Broker and select <b>AC Agarwal Retail MCX</b>.</p></li>
 <li><h3>Enter your Non-Algo API details</h3><p>Use the app key and secret from the Interactive Order (Non-Algo) API in your XTS dashboard. Leave the token field blank and save.</p></li>
-<li><h3>Buy a virtual server</h3><p>Click the pencil icon to edit the new broker, choose Enable Virtual Server, select a plan and buy it. Tradetron emails you the IP address.</p></li>
-<li><h3>Update the IP in XTS</h3><p>In the XTS API dashboard, open the Interactive Order (Non-Algo) API and click Update IP. Paste the IP into Primary IP, save, then click Save IP again to confirm.</p></li>
 <li><h3>Regenerate the token</h3><p>Back in Tradetron, regenerate the token for this broker, the same way as before.</p></li>
 <li><h3>Deploy your MCX strategies here</h3><p>Deploy MCX strategies under <b>AC Agarwal Retail MCX</b>, not under the main AC Agarwal broker.</p></li>
 </ol>
